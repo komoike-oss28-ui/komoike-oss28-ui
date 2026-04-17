@@ -3,7 +3,7 @@
 ### 🚀 About Me
 - 🎓 **Education**: 東京都立大学 理学部 物理学科 (2026年3月卒業) -> 電気通信大学大学院　宇都研究室(2026年4月~)
 - 🎯 **Goal**: AIエンジニア / データサイエンティスト
-- 🔭 **Current Focus**: IRTと呼ばれる統計モデルとオープンソースのLLMを用いて模擬患者AIの作成
+- 🔭 **Current Focus**: IRTと呼ばれる統計モデルとオープンソースのLLMを用いた模擬患者AIの研究
 
 ### 🛠 Tech Stack
 - **Languages**: Python (NumPy, pandas, Scikit-learn, PyTorch)
